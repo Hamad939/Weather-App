@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1 style="color: white">Weather App</h1>
+      <div class="search">
+        <input type="search" id="search" />
+        <button id="btn">search</button>
+      </div>
+      <h1></h1>
+    </nav>
+    <section class="map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d211750.24073395605!2d71.40065979315378!3d33.977183196528!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b90f0e79cf%3A0xa816b2637558a412!2sPeshawar%2C%20Pakistan!5e0!3m2!1sen!2s!4v1774968835341!5m2!1sen!2s"
+        width="80%"
+        height="450"
+        style="filter: invert(90%) hue-rotate(180deg) grayscale(5%)"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <section id="weather"></section>
+    <div style="height: 400px"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
